@@ -1,0 +1,300 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: #fffff4;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-bottom: 16px;
+  font-family: "Merriweather";
+}
+
+.wrapper {
+  min-height: 100%;
+  width: 75%;
+  margin: 0 auto;
+  padding-bottom: 100px;
+}
+
+@font-face {
+  font-family: "Merriweather";
+  src: url(../css/fonts/Merriweather-VariableFont_opszwdthwght.ttf);
+}
+nav {
+  height: 50px;
+  background-color: #1c1212;
+  display: flex;
+  align-items: center;
+  width: 75%;
+  margin: 0 auto;
+  justify-content: space-evenly;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.hero {
+  width: 80%;
+  height: 400px;
+  background-color: lightgray;
+  margin: 0 auto;
+  margin-top: 100px;
+  background-image: url("../images/pexels-mnannapaneni-7173118.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.home-title {
+  text-align: center;
+  font-size: 48px;
+  margin-top: 32px;
+}
+
+.home-text {
+  width: 80%;
+  margin: 0 auto;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.home-click {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 18px;
+  font-style: italic;
+}
+
+.home-p-holder {
+  width: 80%;
+  margin: 0 auto;
+  height: 300px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 32px;
+  padding-bottom: 50px;
+}
+.home-p-holder .pres-holder {
+  width: 23%;
+  height: 100%;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+.home-p-holder .pres-holder:hover {
+  transform: scale(1.05);
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+.home-p-holder .pres-holder .pres-img {
+  width: 100%;
+  height: 80%;
+  background-color: yellow;
+}
+.home-p-holder .pres-holder .pres-caption {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 8px;
+  color: black;
+}
+.home-p-holder .pres-holder .pres-caption:hover {
+  text-decoration: underline;
+}
+.home-p-holder .pres-holder #p-home-1 {
+  background-image: url("../images/washington.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.home-p-holder .pres-holder #p-home-2 {
+  background-image: url("../images/adams.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.home-p-holder .pres-holder #p-home-3 {
+  background-image: url("../images/jefferson.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.home-p-holder .pres-holder #p-home-4 {
+  background-image: url("../images/madison.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.pres-header {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 75px;
+}
+.pres-header .pres-text {
+  width: 60%;
+}
+.pres-header .pres-text h1 {
+  font-size: 52px;
+}
+.pres-header .pres-text p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.pres-header .pres-hero {
+  width: 35%;
+  height: 400px;
+  background-color: lightgray;
+  background-size: cover;
+  margin: 0 auto;
+  margin-top: 16px;
+}
+.pres-header #washington {
+  background-image: url("../images/washington.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#washington-hero-2 {
+  width: 100%;
+  height: 400px;
+  background-color: lightgray;
+  background-image: url("../images/washington-two.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 0 auto;
+  margin-top: 32px;
+}
+
+.pres-header {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 75px;
+}
+.pres-header .pres-text {
+  width: 60%;
+}
+.pres-header .pres-text h1 {
+  font-size: 52px;
+}
+.pres-header .pres-text p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.pres-header .pres-hero {
+  width: 35%;
+  height: 400px;
+  background-color: lightgray;
+  margin: 0 auto;
+  margin-top: 16px;
+}
+.pres-header #adams {
+  background-image: url("../images/adams.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#adams-hero-2 {
+  width: 100%;
+  height: 400px;
+  background-color: lightgray;
+  background-image: url("../images/adams-hero-two.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 0 auto;
+  margin-top: 32px;
+}
+
+.pres-header {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 75px;
+}
+.pres-header .pres-text {
+  width: 60%;
+}
+.pres-header .pres-text h1 {
+  font-size: 52px;
+}
+.pres-header .pres-text p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.pres-header .pres-hero {
+  width: 35%;
+  height: 400px;
+  background-color: lightgray;
+  margin: 0 auto;
+  margin-top: 16px;
+}
+.pres-header #jefferson {
+  background-image: url("../images/jefferson.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#jefferson-hero-2 {
+  width: 100%;
+  height: 400px;
+  background-color: lightgray;
+  background-image: url("../images/jefferson-hero-two.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 0 auto;
+  margin-top: 32px;
+}
+
+.pres-header {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 75px;
+}
+.pres-header .pres-text {
+  width: 60%;
+}
+.pres-header .pres-text h1 {
+  font-size: 52px;
+}
+.pres-header .pres-text p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.pres-header .pres-hero {
+  width: 35%;
+  height: 400px;
+  background-color: lightgray;
+  margin: 0 auto;
+  margin-top: 16px;
+}
+.pres-header #madison {
+  background-image: url("../images/madison.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#madison-hero-2 {
+  width: 100%;
+  height: 400px;
+  background-color: lightgray;
+  background-image: url("../images/madison-hero-two.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 0 auto;
+  margin-top: 32px;
+}

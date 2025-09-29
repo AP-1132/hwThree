@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  background-color: #fffff4;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-bottom: 16px;
+  font-family: "Merriweather";
+}
+
+.wrapper {
+  min-height: 100%;
+  width: 75%;
+  margin: 0 auto;
+  padding-bottom: 100px;
+  //   background-color: beige;
+}
+
+@font-face {
+  font-family: "Merriweather";
+  src: url(../css/fonts/Merriweather-VariableFont_opsz\wdth\wght.ttf);
+}

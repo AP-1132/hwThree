@@ -1,0 +1,43 @@
+.pres-header {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 75px;
+
+  .pres-text {
+    width: 60%;
+
+    h1 {
+      font-size: 52px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+  }
+  .pres-hero {
+    width: 35%;
+    height: 400px;
+    background-color: lightgray;
+    margin: 0 auto;
+    margin-top: 16px;
+  }
+
+  #adams {
+    background-image: url("../images/adams.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+}
+
+#adams-hero-2 {
+  width: 100%;
+  height: 400px;
+  background-color: lightgray;
+  background-image: url("../images/adams-hero-two.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 0 auto;
+  margin-top: 32px;
+}
